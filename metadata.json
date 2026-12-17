@@ -1,0 +1,6 @@
+{
+  "name": "MijahKu",
+  "description": "Kalender pemijahan ikan berbasis fase bulan dan suhu air untuk pembudidaya ikan Indonesia.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
